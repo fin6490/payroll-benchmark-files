@@ -1,0 +1,9 @@
+employee_id,monthly_production_bonus,garnishment_order,disposable_earnings_pct
+E-101,1600.00,N,
+E-102,1200.00,N,
+E-103,2000.00,Y,0.80
+E-104,1400.00,N,
+E-105,2400.00,N,
+E-106,1800.00,Y,0.80
+E-107,1000.00,N,
+E-108,2200.00,N,
